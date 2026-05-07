@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0
+asyncpg
+alembic
+pydantic-settings
+email-validator
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+redis
+prometheus-fastapi-instrumentator
+python-json-logger
+httpx
+pytest
+pytest-asyncio
+pytest-cov
